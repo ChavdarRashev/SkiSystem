@@ -1,0 +1,138 @@
+html,
+body {
+   margin:0;
+   padding:0;
+   height:100%;
+   background-color: #fffafa;
+}
+#container {
+   min-height:100%;
+   position:relative;
+}
+#header {
+   background: #bdbfbd;
+   min-height: 100px;
+   border: 1px solid #888686;
+   overflow: auto;
+   
+}
+#body {
+   padding:30px;
+   padding-bottom:70px;   /* Height of the footer + height of padding */
+   color: #484848;
+}
+
+#footer {
+   position:absolute;
+   bottom:0;
+   width:100%;
+   height:50px;   /* Height of the footer */
+   border: 1px solid #cccccc;
+   background-color: #ecebeb;
+   color: #484848;
+}
+
+
+/*header.php*/
+#logo {
+	margin: 20px 0 0 20px;
+	float: left
+}
+
+#logo img {	
+	border: 1px solid #cccccc;
+	box-shadow: 10px 10px 3px #9e9b9b;
+	max-width:100%;
+	height:auto;
+}
+
+#time {
+	float: right;
+	margin: 15px 50px 0 0;;
+}
+#clock {
+	font-size: 28px;
+  border-bottom: 2px solid #8a8a8a;
+  text-align: center;
+    color: #383838;;
+}
+#date {
+	padding: 5px 0px 5px 0px;
+  color: #404040;
+}
+
+
+
+
+/*footer.php */
+
+#sub_footer {
+	margin: 15px 0px 0 20px;
+	font-family: Arial,sans-serif;
+	line-height: 2.5em;
+	font-size: 12px;
+	margin: 15px 0px 0 20px;
+}
+#sub_footer img {
+	display: inline;
+	float: left;
+	margin: 0 15px 0 0;
+}
+
+
+/* index.php */
+
+#login {
+margin-top: 30px;
+}
+
+#login_form {
+margin: 0px auto;	
+width: 300px;
+height: 200px;
+border: 1px solid #cccccc;
+-moz-border-radius: 6px;
+-webkit-border-radius: 6px;
+-khtml-border-radius: 6px;
+border-radius: 6px;
+font-weight: bold;
+background-color:#ecebeb;
+}	
+
+#ol{
+padding: 0px;
+}
+
+#login_form li {
+list-style-type: none;
+width: 220px;
+margin:15px auto 0 auto;
+}
+
+#login_form label {
+text-align: left;
+width: 110px;
+float: left;
+}
+#login_form input {
+width: 100px;
+}
+
+#third_li {
+width:100px;
+margin:25px auto;
+}
+
+#error_mess {
+height: 20px;
+margin: 15px auto 0 auto;
+font-size: 14px;
+font-weight: normal;
+width: 240px;
+color: red;
+}
+
+#login_button{
+	font-weight: bold;
+  height: 28px;
+}
